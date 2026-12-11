@@ -1,0 +1,10 @@
+numpy<2
+opencv-python-headless<5
+pillow
+torch
+torchvision
+transformers<5
+rapidocr-onnxruntime
+huggingface_hub
+requests
+pytest
